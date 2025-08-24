@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Scratch - Panadería y Huerto</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff8f0;
+            color: #333;
+        }
+        header {
+            background-color: #b87a4b;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        nav {
+            background: #e9d7c5;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #5a3e2b;
+            font-weight: bold;
+        }
+        .hero {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: url('images/hero.jpg') no-repeat center center/cover;
+            color: white;
+        }
+        .section {
+            padding: 2rem;
+            text-align: center;
+        }
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .producto {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 1rem;
+        }
+        .producto img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #b87a4b;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 2rem;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #b87a4b;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background-color: #8a5d36;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>From Scratch</h1>
+        <p>Panadería y productos frescos del huerto</p>
+    </header>
+    <nav>
+        <a href="#productos">Productos</a>
+        <a href="#pagos">Métodos de Pago</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+    <section class="hero">
+        <h2>Hecho con amor, desde cero</h2>
+    </section>
+    <section id="productos" class="section">
+        <h2>Nuestros Productos</h2>
+        <div class="productos">
+            <div class="producto"><img src="images/pan-banana.jpg" alt="Pan de banana"><p>Pan de banana</p></div>
+            <div class="producto"><img src="images/pan-zanahoria.jpg" alt="Pan de zanahoria"><p>Pan de zanahoria</p></div>
+            <div class="producto"><img src="images/sourdough.jpg" alt="Sourdough Bread"><p>Sourdough Bread</p></div>
+            <div class="producto"><img src="images/chocolate-chips.jpg" alt="Chocolate Chips"><p>Chocolate Chips</p></div>
+            <div class="producto"><img src="images/cinnamon-roll-cookie.jpg" alt="Cinnamon Roll Cookie"><p>Cinnamon Roll Cookie</p></div>
+            <div class="producto"><img src="images/brownie-cookie.jpg" alt="Brownie Cookie"><p>Brownie Cookie</p></div>
+            <div class="producto"><img src="images/jalea-fresa.jpg" alt="Jalea de Fresa"><p>Jalea de Fresa</p></div>
+            <div class="producto"><img src="images/huevos.jpg" alt="Huevos frescos"><p>Huevos Frescos</p></div>
+        </div>
+    </section>
+    <section id="pagos" class="section" style="background:#fff0e1;">
+        <h2 style="color:#b87a4b; font-size:2rem;">Métodos de Pago</h2>
+        <p style="font-size:18px; margin-bottom:1rem;">Selecciona tu método preferido:</p>
+        <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
+            <a href="https://www.paypal.me/TuCuenta" target="_blank" class="btn">Pagar con PayPal</a>
+        </div>
+        <div style="margin-top:1.5rem; font-size:16px; color:#333;">
+            <p><strong>Zelle:</strong> belhernandez1993@gmail.com</p>
+            <p><strong>Cash App:</strong> $TuUsuarioCashApp</p>
+        </div>
+    </section>
+    <section id="contacto" class="section">
+        <h2>Contacto</h2>
+        <p><strong>Teléfono:</strong> 7866258523</p>
+        <p><strong>Email:</strong> belhernandez1993@gmail.com</p>
+    </section>
+    <footer>
+        <p>&copy; 2025 From Scratch - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
